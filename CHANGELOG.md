@@ -3,6 +3,14 @@
 Runner releases and the test versions in each. A major test version changes the numbers, so results are compared
 only within one; see Versions in [METHODOLOGY.md](METHODOLOGY.md).
 
+## 1.8.0
+
+cpu 2.0.0, disk 1.0.0, web 2.0.1, db 2.0.0, build 1.0.1, network 2.0.1, latency 3.3.0
+
+- latency 3.3.0: a new target, `lighter`, a GET of the next nonce of an account on the Lighter API, which a bot asks
+  for before each order. Its CloudFront distribution caches most public GETs for a second or more; this one it passes
+  to the exchange every time (X-Cache: Miss). The other targets are unchanged.
+
 ## 1.7.0
 
 cpu 2.0.0, disk 1.0.0, web 2.0.1, db 2.0.0, build 1.0.1, network 2.0.1, latency 3.2.0
